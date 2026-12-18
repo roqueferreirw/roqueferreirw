@@ -2,7 +2,7 @@
 Software Engineering Student · Backend Development
 
 
-<img src="../roqueferreirw/Imagens/gittt.jpeg">
+<img src="./Imagens/gittt.jpeg" alt="decoracao" width="100%">
 
 Technological
 
