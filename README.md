@@ -1,7 +1,11 @@
 ## ROQUE FERREIRA
 Software Engineering Student · Backend Development
 
-#Tech
+
+<img src="../roqueferreirw/Imagens/gittt.jpeg">
+
+Technological
+
 
 <p>
   <img src="https://img.shields.io/badge/Java-242424?style=flat-square&logo=openjdk&logoColor=white">
